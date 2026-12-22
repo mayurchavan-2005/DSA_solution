@@ -37,6 +37,7 @@ The goal is not just to solve problems, but to understand:
 ## Programming Language
 
 - **Primary language:** Java
+- other languages also like python , c++.
 
 Solutions may be added in other languages later, but each solution should clearly identify its language.
 
