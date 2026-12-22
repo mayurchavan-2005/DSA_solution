@@ -68,6 +68,33 @@ DSA_Solution/
 
 Organize files by topic. Use descriptive filenames that identify the problem or algorithm.
 
+## 📚 DSA Learning Resources
+
+### DSA Patterns Cheat Sheet
+
+A comprehensive guide covering 19 important DSA patterns:
+
+- HashMap and HashSet
+- Prefix Sum
+- Two Pointers
+- Sliding Window
+- Stack and Monotonic Stack
+- Fast and Slow Pointers
+- Binary Search
+- Merge Intervals
+- Backtracking
+- Trie
+- Trees and Recursion
+- Heap and Priority Queue
+- BFS and DFS
+- Union Find
+- Topological Sort
+- Shortest Path
+- Greedy
+- Dynamic Programming
+
+📖 [Download DSA Patterns Guide](docs/DSA_19_Patterns_Explained_with_Diagrams.pdf)
+
 ## Solution Format
 
 Where practical, each solution should include:
