@@ -118,7 +118,7 @@ public class LinearSearch {
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/mayur-2005/DSA_Solution.git
+   git clone https://github.com/mayurchavan-2005/DSA_Solution.git
    ```
 
 2. Open the project in your preferred IDE (IntelliJ IDEA, Eclipse, or VS Code).
@@ -162,7 +162,7 @@ If you contribute:
 
 **Author:** Mayur Chavan
 
-- GitHub: [YOUR_GITHUB_PROFILE](https://github.com/mayur-2005)
+- GitHub:(https://github.com/mayurchavan-2005)
 
 ---
 
