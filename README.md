@@ -77,7 +77,7 @@ A comprehensive guide covering 19 important DSA patterns:
 
 - HashMap and HashSet
 - Prefix Sum
-- Two Pointers
+- Two Pointers :- 977
 - Sliding Window
 - Stack and Monotonic Stack
 - Fast and Slow Pointers
