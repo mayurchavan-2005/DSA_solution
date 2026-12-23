@@ -12,7 +12,7 @@ The goal is not just to solve problems, but to understand:
 - Time and space complexity.
 - How to improve a solution.
 
-## Topics Covered
+## Topics Covering
 
 | # | Topic | Status |
 |---|---|---|
